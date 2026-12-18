@@ -4,7 +4,7 @@ MzansiLedger is an invoice, 15% South African VAT, and cash-flow tracking web ap
 
 **[Project Guide](./project-guide.md)** · **Demo Media:** `TODO (./docs/demo.gif planned for Week 4)`
 
-> **Project Status:** Active 4-week capstone build. **Week 1 is complete** (PostgreSQL + Flyway schema, client/invoice CRUD REST API, server-side 15% VAT engine, and React UI). Authentication (Week 2), PDF generation and VAT summaries (Week 3), and Testcontainers + Docker deployment (Week 4) are in progress.
+> **Project Status:** Active 4-week build. **Week 1 is complete** (PostgreSQL + Flyway schema, client/invoice CRUD REST API, server-side 15% VAT engine, and React UI). Authentication (Week 2), PDF generation and VAT summaries (Week 3), and Testcontainers + Docker deployment (Week 4) are in progress.
 
 ## Key Features
 
@@ -109,8 +109,3 @@ Example `POST /api/v1/invoices` request and server-computed 15% VAT response:
 - **Hardcoded Week 1 User Scope (No Auth Yet):** All queries currently scope to a seeded development user (`00000000-0000-0000-0000-000000000001`) without Spring Security. Stateless JWT authentication (`register`, `login`, `refresh`) and BCrypt password hashing are scheduled for **Week 2**.
 - **No Tax Invoice PDF Export or Overdue Automation Yet:** Invoices are currently managed via JSON/UI only, and `OVERDUE` status is set manually. Server-side OpenPDF generation, SQL VAT summary endpoints, and a `@Scheduled` overdue job are scheduled for **Week 3**.
 - **Integration Tests Require Live Local Postgres:** The backend test suite does not yet spin up ephemeral database containers or CI workflows. MockMvc + Testcontainers integration tests, application Dockerfiles, and GitHub Actions CI are scheduled for **Week 4**.
-
-## License & Attribution
-
-- **License:** `TODO` — No `LICENSE` file has been added to this repository yet.
-- **Context:** Built from scratch as Project 1 of a 4-week Spring Boot & React capstone specification.

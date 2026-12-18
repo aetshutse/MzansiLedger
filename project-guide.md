@@ -11,7 +11,7 @@
 
 1. [Project Overview at Large](#1-project-overview-at-large)
    - [1.1 Product Vision & Domain Problem](#11-product-vision--domain-problem)
-   - [1.2 4-Week Capstone Roadmap](#12-4-week-capstone-roadmap)
+   - [1.2 4-Week Product Roadmap](#12-4-week-product-roadmap)
    - [1.3 Non-Negotiable Engineering Rules](#13-non-negotiable-engineering-rules)
    - [1.4 System Architecture & Request Lifecycle](#14-system-architecture--request-lifecycle)
 2. [Week 1 Deep Dive — Infrastructure & Database Layer](#2-week-1-deep-dive--infrastructure--database-layer)
@@ -47,7 +47,7 @@ Many small businesses outgrow spreadsheets when tracking:
 - **Mixed VAT supplies:** In South Africa, standard-rated supplies carry **15% VAT** (`0.15`), while disbursements, exempt items, or zero-rated items on the same invoice carry **0% VAT** (`vat_applicable = false`).
 - **Exact Rand & Cent financial accuracy (ZAR / `R`):** Financial software cannot tolerate floating-point rounding drift (`R 149.99999999998`). Every calculation must reconcile to the exact cent (`scale = 2`, `RoundingMode.HALF_UP`).
 
-### 1.2 4-Week Capstone Roadmap
+### 1.2 4-Week Product Roadmap
 
 | Phase | Status | Core Deliverables |
 | :--- | :--- | :--- |
